@@ -1,0 +1,10 @@
+[dev]
+patch = ["src/view.rs", "src/ui/**/*.rs"]
+features = []
+bin = "minesweeper"
+
+[bundle]
+name = "Minesweeper"
+id = "local.minesweeper"
+icon = "assets/icon.icns"
+category = "public.app-category.puzzle-games"
