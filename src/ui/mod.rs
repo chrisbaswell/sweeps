@@ -23,7 +23,7 @@ const CELL: std::ops::RangeInclusive<f32> = 20.0..=56.0;
 
 fn window_for(d: Difficulty, cell: f32) -> (f32, f32) {
     let width = d.cols() as f32 * cell + 2.0 * MARGIN;
-    (width.max(368.0), d.rows() as f32 * cell + TOOLBAR + HUD + FOOTER)
+    (width.max(380.0), d.rows() as f32 * cell + TOOLBAR + HUD + FOOTER)
 }
 
 /// What the sidebar adds to the window's width right now.

@@ -36,7 +36,7 @@ pub fn toggle(s: &State, p: &Palette) -> El {
     let at = |x: f32, y: f32| [x, y];
     let icon = el().size(18.0, 14.0).radius(3.5).border(1.4, p.ink)
         .child(el().absolute(0.0, 0.0).size(18.0, 14.0).shape(Shape::new().line(at(6.4, 1.0), at(6.4, 13.0), 1.4, LineCap::Butt, p.ink)));
-    let button = el().key("sidebar-toggle").absolute(if open { SIDEBAR - EDGE - 40.0 } else { 80.0 }, 9.0)
+    let button = el().key("sidebar-toggle").absolute(if open { SIDEBAR - EDGE - 40.0 } else { 92.0 }, 9.0)
         .size(34.0, 34.0).center().radius(17.0)
         .role("button").label(if open { "Hide sidebar" } else { "Show sidebar" }).help("Stats and past games (⌃⌘S)").focusable(true)
         .press_scale(0.92).motion(motion::SNAPPY)

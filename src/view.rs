@@ -13,7 +13,7 @@ use crate::ui::{FOOTER, HUD, TOOLBAR, board, cell_size, hud, picker, sidebar, si
 /// How far the classic case reaches past the board.
 const CASE: f32 = 10.0;
 /// Room kept clear for the window's own buttons and the sidebar's.
-const LIGHTS: f32 = 120.0;
+const LIGHTS: f32 = 134.0;
 
 pub fn view(s: &State, cx: &mut Cx<State>) -> El {
     let p = palette(cx.system_dark());
