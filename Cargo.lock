@@ -199,15 +199,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "minesweeper"
-version = "0.1.0"
-dependencies = [
- "chrono",
- "emojis",
- "rune",
-]
-
-[[package]]
 name = "num-traits"
 version = "0.2.19"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1121,6 +1112,15 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "dcf32d66269b5fbb8558334e8d22b657b2f7af0dd2ef56c231541099a862e464"
 dependencies = [
  "serde",
+]
+
+[[package]]
+name = "sweeps"
+version = "0.1.0"
+dependencies = [
+ "chrono",
+ "emojis",
+ "rune",
 ]
 
 [[package]]

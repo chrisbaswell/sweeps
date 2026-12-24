@@ -1,4 +1,4 @@
-//! Named moments for snapshots: `minesweeper --snap out.png --scene lost`.
+//! Named moments for snapshots: `sweeps --snap out.png --scene lost`.
 
 use crate::game::{Cover, Difficulty, Game, Phase};
 use crate::history::Played;

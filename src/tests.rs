@@ -145,7 +145,7 @@ fn the_clock_starts_on_the_first_click_and_stops_at_the_end() {
 
 #[test]
 fn a_win_saves_the_best_time_and_a_slower_one_does_not_replace_it() {
-    let dir = std::env::temp_dir().join(format!("minesweeper-best-{}", std::process::id()));
+    let dir = std::env::temp_dir().join(format!("sweeps-best-{}", std::process::id()));
     let path = dir.join("preferences.txt");
     let mut p = Player::at(Some(dir.clone()));
     p.dir = Some(dir);
@@ -255,7 +255,7 @@ fn covers_ripple_away_from_the_press_over_still_numbers() {
 
 #[test]
 fn finished_games_are_listed_counted_and_kept() {
-    let dir = std::env::temp_dir().join(format!("minesweeper-past-{}", std::process::id()));
+    let dir = std::env::temp_dir().join(format!("sweeps-past-{}", std::process::id()));
     let mut p = Player::at(Some(dir.clone()));
     p.dir = Some(dir.clone());
     p.click("cell-40");
@@ -282,7 +282,7 @@ fn finished_games_are_listed_counted_and_kept() {
 
 #[test]
 fn hiding_the_sidebar_keeps_the_game_and_is_remembered() {
-    let dir = std::env::temp_dir().join(format!("minesweeper-sidebar-{}", std::process::id()));
+    let dir = std::env::temp_dir().join(format!("sweeps-sidebar-{}", std::process::id()));
     let mut p = Player::at(Some(dir.clone()));
     p.dir = Some(dir.clone());
     p.click("cell-40");

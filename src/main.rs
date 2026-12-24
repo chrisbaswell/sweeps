@@ -21,7 +21,7 @@ use store::Prefs;
 fn main() {
     // Snapshots and scripts render without a window, and must not read or write real scores.
     let dir = if rune::is_headless() { None } else { store::default_dir() };
-    rune::set_app_id("local.minesweeper");
+    rune::set_app_id("local.sweeps");
     app(dir).run();
 }
 
@@ -38,7 +38,7 @@ fn app(dir: Option<PathBuf>) -> App<State> {
         min_size: Some(ui::min_window_size(&prefs)),
         // San Francisco, from the system. Rune's own default is Inter.
         families: ("\".SF NS\", Inter", "ui-monospace"),
-        ..AppSpec::new("Minesweeper", ui::window_size(&prefs), State::default, view::view)
+        ..AppSpec::new("Sweeps", ui::window_size(&prefs), State::default, view::view)
     };
     let app = App::new(spec)
         .color_scheme(ColorScheme::System)

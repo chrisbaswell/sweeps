@@ -124,7 +124,7 @@ mod tests {
 
     #[test]
     fn games_are_added_to_the_file_and_damage_is_skipped() {
-        let dir = std::env::temp_dir().join(format!("minesweeper-history-{}", std::process::id()));
+        let dir = std::env::temp_dir().join(format!("sweeps-history-{}", std::process::id()));
         let path = dir.join("history.txt");
         let (a, b) = (game(Difficulty::Easy, true, 31_220), game(Difficulty::Hard, false, 9));
         append(&path, &a).unwrap();

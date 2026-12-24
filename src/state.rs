@@ -220,7 +220,7 @@ impl State {
         if let Some(path) = &self.history_path
             && let Err(error) = history::append(path, &game)
         {
-            eprintln!("minesweeper: could not save to {}: {error}", path.display());
+            eprintln!("sweeps: could not save to {}: {error}", path.display());
         }
         self.history.push(game);
     }
@@ -271,7 +271,7 @@ impl State {
             && let Err(error) = handle.set_menu(menu::items(&self.prefs))
             && error != MenuError::NotRunning
         {
-            eprintln!("minesweeper: could not update the menu bar: {error:?}");
+            eprintln!("sweeps: could not update the menu bar: {error:?}");
         }
     }
 
@@ -279,7 +279,7 @@ impl State {
         if let Some(path) = &self.path
             && let Err(error) = self.prefs.save(path)
         {
-            eprintln!("minesweeper: could not save {}: {error}", path.display());
+            eprintln!("sweeps: could not save {}: {error}", path.display());
         }
     }
 }
