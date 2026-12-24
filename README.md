@@ -14,8 +14,6 @@ Everything is saved in `~/Library/Application Support/Sweeps`: `preferences.txt`
 
 [Download Sweeps](https://github.com/chrisbaswell/sweeps/releases/latest/download/Sweeps.zip), unzip it and move it to your Applications folder. It needs a Mac with Apple silicon on macOS 26 or later.
 
-Apple hasn't notarized this build, so macOS blocks it the first time. Try to open it once, then go to System Settings > Privacy & Security and click Open Anyway.
-
 ## Before you build
 
 You need a Mac on macOS 26 or later. Install these once:
