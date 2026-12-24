@@ -13,6 +13,16 @@ pub const ALL: &[Scene] = &[
         play(s, Difficulty::Easy);
         past(s);
     }),
+    // The pictures on the website.
+    ("website", |s| {
+        play(s, Difficulty::Hard);
+        past(s);
+        for (i, game) in s.history.iter_mut().enumerate().filter(|(i, _)| i % 3 != 2) {
+            game.difficulty = Difficulty::Hard;
+            game.ms = 163_000 + (i as u64 * 23_417) % 90_000;
+        }
+        s.prefs.best[2] = s.history.iter().filter(|g| g.won && g.difficulty == Difficulty::Hard).map(|g| g.ms).min();
+    }),
     ("classic-history", |s| {
         classic(s, play);
         past(s);

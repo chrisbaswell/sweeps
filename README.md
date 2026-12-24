@@ -10,6 +10,12 @@ A minesweeper game for Mac, built with [Rune](https://github.com/anomalyco/rune)
 
 Everything is saved in `~/Library/Application Support/Sweeps`: `preferences.txt` has settings and best times, `history.txt` has one line per finished game.
 
+## Download
+
+[Download Sweeps](https://github.com/chrisbaswell/sweeps/releases/latest/download/Sweeps.zip), unzip it and move it to your Applications folder. It needs a Mac with Apple silicon on macOS 26 or later.
+
+Apple hasn't notarized this build, so macOS blocks it the first time. Try to open it once, then go to System Settings > Privacy & Security and click Open Anyway.
+
 ## Before you build
 
 You need a Mac on macOS 26 or later. Install these once:
@@ -57,3 +63,4 @@ cargo run -- --snap lost.png --scene lost --theme dark --settle
 - `src/view.rs`, `src/ui/`: the window, both boards, counters and emoji picker
 - `src/store.rs`: preferences on disk
 - `src/history.rs`: past games on disk, and stats
+- `website/`: the site, plain files with nothing to build. Its screenshots are the `website` scene at 1192 × 640
